@@ -321,7 +321,7 @@ function glyphLayer(st,it,col,W){const k=W/BASE,G=mk(W),x=G.getContext('2d');con
  if(tint){x.globalCompositeOperation='source-in';x.fillStyle=paint(x,st,col,cx,cy,sz);x.fillRect(0,0,W,W)}
  if(st.g.gloss){x.globalCompositeOperation='source-atop';const g=x.createLinearGradient(0,cy-sz/2,0,cy+sz/2);g.addColorStop(0,'rgba(255,255,255,.6)');g.addColorStop(.48,'rgba(255,255,255,.12)');g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(0,0,0,.14)');x.fillStyle=g;x.fillRect(0,0,W,W)}
  x.globalCompositeOperation='source-over';return G}
-function tinted(G,color){const T=mk(G.width),t=T.getContext('2d');t.drawImage(G,0,0);t.globalCompositeOperation='source-in';t.fillStyle=color;t.fillRect(0,0,T.width,T.height);return T}
+function tinted(G,color){const T=mk(G.width),t=T.getContext('2d');t.drawImage(G,0,0);t.globalCompositeOperation='source-in';t.fillStyle=color;t.fillRect(0,0,T.width,T.height);t.globalCompositeOperation='source-over';return T}
 function smear(L,dx,dy,len){const t=L.getContext('2d');let o=1;while(o<len){const s=Math.min(o,len-o);t.drawImage(L,dx*s,dy*s);o+=s}}
 function shadowOnly(c,G,color,blur,ox,oy,times){const W=G.width;c.save();c.shadowColor=color;c.shadowBlur=blur;c.shadowOffsetX=ox+W*2;c.shadowOffsetY=oy;for(let i=0;i<(times||1);i++)c.drawImage(G,-W*2,0);c.restore()}
 function drawGlyphFx(c,G,st,col,W){const k=W/BASE,g=st.g,amt=g.shAmt,a=g.shAng*Math.PI/180,dx=Math.cos(a),dy=Math.sin(a);
