@@ -1,0 +1,72 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#111312">
+<title>FORS — Галерея логотипов</title><link rel="icon" href="FORS-EV/FORS-Icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f8f8f5;background:#111312;font:16px/1.35 Arial,sans-serif;--g:#c4f63d;--grey:#a3a6a4;--line:#343735}main{width:min(92%,1570px);margin:auto}header,nav,.row,.actions,.meta,footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:96px;border-bottom:1px solid var(--line)}.mark{font:bold italic 35px/1 Arial;letter-spacing:-2px;display:flex;align-items:center;gap:8px}.mark img{width:37px}.label{font:12px monospace;letter-spacing:.1em;color:var(--grey);margin-left:10px;border-left:1px solid var(--line);padding-left:17px}
+h1{font-size:clamp(43px,6.1vw,94px);line-height:1;letter-spacing:-.063em;margin:52px 0 15px}p{color:var(--grey);margin:0;font-size:17px}
+button,a{font:inherit;text-decoration:none;background:none;border:0;cursor:pointer;padding:0;color:inherit;transition:.18s}button:focus-visible,a:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.pill,nav button{display:inline-flex;justify-content:center;align-items:center;background:#262928;gap:9px;font-weight:bold;font-size:14px;border-radius:33px;padding:13px 19px;white-space:nowrap}nav button{color:#d4d7d4;background:#212422}button:hover,a:hover{color:var(--g)}button.on{color:#121411;background:white}.green,.green:hover{color:#121411;background:var(--g)}.green:hover{filter:brightness(.93)}.green:disabled{opacity:.7}.row{gap:7px}
+nav{position:sticky;top:0;padding:20px 0;margin:20px 0 6px;z-index:2;background:#111312f5;backdrop-filter:blur(15px)}.heart{color:var(--g)}section{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px}.tile{width:100%;aspect-ratio:1;display:grid;place-items:center;cursor:zoom-in;overflow:hidden;border-radius:18px;border:1px solid #ffffff0f}.tile img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .28s}.tile:hover img{transform:scale(1.055)}.ev .tile img{width:88%;height:auto}.icon .tile img{width:44%}.meta{padding:10px 0;gap:3px}.num{font:bold 12px monospace;color:#c5cbc4}.meta button,.meta a,.round{width:32px;height:32px;display:grid;place-items:center;border-radius:50%}.meta button:hover,.meta a:hover,.round{background:#282b29}.meta span{flex:1;font-size:14px;letter-spacing:-.25px;margin-left:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}svg{display:block;flex-shrink:0}footer{margin-top:42px;padding:28px 0;border-top:1px solid var(--line);color:#acafac;font-size:14px}dialog{border:none;background:#171918;color:white;border-radius:24px;padding:20px;width:min(94%,880px);max-height:97dvh}dialog::backdrop{background:#080908dd;backdrop-filter:blur(12px)}.round{height:42px;width:42px}.display{display:flex;justify-content:center;align-items:center;border-radius:16px;width:100%;height:min(64dvh,70vw);margin:14px 0;overflow:hidden}.display img{max-width:100%;max-height:100%;object-fit:contain}.display.ev img{width:90%}.display.icon img{width:38%}.actions{gap:8px}#msg{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);background:var(--g);color:#111;padding:14px 22px;border-radius:24px;z-index:4;font-size:14px}#empty{text-align:center;padding:80px 0}#title{font-weight:bold;font-size:18px}.desc{color:var(--grey);font-size:13px;margin-top:3px}
+@media(max-width:1150px){section{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:880px){section{grid-template-columns:repeat(3,minmax(0,1fr))}.label{display:none}nav button{font-size:13px;padding:12px 14px}}
+@media(max-width:700px){header{height:75px}nav{gap:8px;align-items:flex-start;flex-wrap:wrap;padding:12px 0}nav .row{flex-wrap:wrap}nav button{padding:10px 13px}.pill{font-size:13px;padding:12px 15px}h1{margin-top:30px;font-size:46px}p{font-size:15px}.mark{font-size:28px}.mark img{width:31px}section{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 11px}.tile{border-radius:14px}.meta{flex-wrap:wrap;gap:0;padding:6px 0}.meta span{order:5;flex:0 0 100%;margin:1px 0 0;font-size:13px}.num{margin-right:auto}.meta button,.meta a{width:33px;height:33px}dialog{padding:12px}.round{width:35px;height:35px}footer{font-size:12px}.actions{gap:4px}#title{font-size:15px}.display{height:min(74dvh,94vw)}}
+</style></head>
+<body><main><header><div class="mark"><img src="FORS-EV/FORS-Icon.png" alt="">FORS<span class="label">КОЛЛЕКЦИЯ ЗНАКОВ</span></div><button id="zip" class="pill green"></button></header>
+<h1>Логотипы FORS</h1><p>Детейлинг и техцентр · Выездная зарядка и эвакуатор</p>
+<nav><div class="row" id="filters"></div><button id="favorite"></button></nav>
+<section></section><p id="empty" hidden>Нажмите на сердечко под логотипом, чтобы сохранить его здесь.</p>
+<footer><span>Избранное сохраняется в этом браузере</span><button onclick="scrollTo({top:0,behavior:'smooth'})">Наверх ↑</button></footer></main>
+<dialog><div class="actions"><div><div id="title"></div><div class="desc"></div></div><button class="round" id="close" aria-label="Закрыть"></button></div><div class="display"><img alt=""></div>
+<div class="actions"><div class="row"><button id="prev" class="round" aria-label="Назад"></button><button id="next" class="round" aria-label="Далее"></button></div><div class="row"><button id="love" aria-label="Избранное" class="round"></button><a class="pill green" id="save" download>Скачать</a></div></div></dialog><div id="msg" hidden></div>
+<script>
+const $=s=>document.querySelector(s),dlg=$('dialog'),grid=$('section'),no=i=>String(i).padStart(2,'0'),fav=new Set(JSON.parse(read())),items=[];
+function read(){try{return localStorage.getItem('fors-logo-v1')||'[]'}catch{return '[]'}}
+const icons={heart:'M12 21S2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-10 13-10 13Z',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',prev:'m15 6-6 6 6 6',next:'m9 6 6 6-6 6',close:'M6 6l12 12M6 18 18 6'};
+function icon(k,filled=false){return '<svg '+(filled?'class="heart"':'')+' width="19" height="19" viewBox="0 0 24 24" fill="'+(filled?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'}
+const names=['Морской синий','Красный овал','Хром','Силуэт','Гоночная полоса','Щит','Синий шестиугольник','Ар-деко','Колесо','Крылья','Лавровый венок','Бриллиант','Ромб','Орёл','Капля','Монограмма','Купе','Корона','Клетчатый флаг','Спидометр','Брызги','Тигр','Искры','Печать','Горы','Ретро','Бесконечность','Волна','Фары','Неон'];
+const ev={"colors":["#f8faf8","#f7f8f2","#050505","#151616","#fff5e8","#f9f8f5","#131517","#effaf5","#131e32","#f4f6ff","#f7fafc","#14283d","#fff8ed","#041734","#fcfcfc","#15131a","#effbe5","#171725","#ff5533","#f4f4fa"],"titles":["Маршрут","На связи","Импульс","Платформа","Киловатты","Диспетчер","Ночная смена","Попутчик","Пульс","Выездной сервис","Техпомощь","Север","Дорожное бюро","Диагностика","Две кнопки","Клуб","Калькулятор","Линия тока","Сигнал","Навигатор"]};
+const add=(id,name,url,group,bg='#000',kind='')=>items.push({id,name,url,group,bg,kind});
+names.forEach((s,i)=>add(no(i+1),s,'Detailing/Fors-'+no(i+1)+'.png',1));
+add('EV','Основной знак','FORS-EV/FORS-Main.png',2,'#f8f9f6','ev');
+add('APP','Иконка приложения','FORS-EV/FORS-Icon.png',2,'#f8f9f6','ev icon');
+ev.titles.forEach((s,i)=>add('EV-'+no(i+1),s,'FORS-EV/FORS-EV-'+no(i+1)+'.png',2,ev.colors[i],'ev'));
+add('A','Исходный щит','Original/Fors-Source.webp',3);add('Б','Вариант щита','Original/Fors-Shield.png',3);
+let filter=0,chosen=false,current=null,view=[],busy=false;
+const labels=['Все','Детейлинг','Электро','Щиты'];
+function draw(){
+ view=items.filter(o=>(!filter||filter===o.group)&&(!chosen||fav.has(o.id)));
+ $('#filters').innerHTML=labels.map((s,i)=>'<button class="'+(i===filter&&!chosen?'on':'')+'" onclick="filter='+i+';chosen=false;draw()">'+s+' '+items.filter(x=>!i||x.group===i).length+'</button>').join('');
+ $('#favorite').innerHTML=icon('heart',fav.size>0&&!chosen)+'Избранное '+fav.size;$('#favorite').className=chosen?'on':'';
+ $('#empty').hidden=!!view.length;
+ if(!busy)$('#zip').innerHTML=icon('down')+(view.length&&view.length!==items.length?'Скачать '+view.length+' · ZIP':'Скачать всё · ZIP');
+ grid.innerHTML=view.map((o,i)=>'<article class="'+o.kind+'"><button style="background:'+o.bg+'" class="tile" onclick="show('+i+')"><img loading="'+(i<8?'eager':'lazy')+'" src="'+o.url+'" alt="'+o.id+' · '+o.name+'"></button><div class="meta"><div class="num">'+o.id+'</div><span>'+o.name+'</span><button aria-label="Избранное" onclick="toggle('+i+')">'+icon('heart',fav.has(o.id))+'</button><a download href="'+o.url+'" aria-label="Скачать">'+icon('down')+'</a></div></article>').join('');
+}
+function toggle(i){let o=view[i];if(fav.has(o.id))fav.delete(o.id);else fav.add(o.id);try{localStorage.setItem('fors-logo-v1',JSON.stringify([...fav]))}catch{}draw();if(dlg.open){if(view.length)show(Math.min(i,view.length-1));else dlg.close()}}
+function show(i){current=i;let o=view[i],im=$('.display img');im.src=o.url;im.alt=o.name;$('.display').className='display '+o.kind;$('.display').style.background=o.bg;$('#title').textContent=o.id+' · '+o.name;$('.desc').textContent=labels[o.group]+' · '+o.url.split('.').pop().toUpperCase()+(o.group===2?' · прозрачный фон':'');$('#love').innerHTML=icon('heart',fav.has(o.id));$('#save').href=o.url;if(!dlg.open)dlg.showModal();history.replaceState(null,'','#'+o.id)}
+$('#favorite').onclick=()=>{chosen=!chosen;filter=0;draw()};$('#love').onclick=()=>toggle(current);
+for(let k of ['prev','next','close'])$('#'+k).innerHTML=icon(k);
+function step(n){show((current+n+view.length)%view.length)}
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);$('#close').onclick=()=>dlg.close();dlg.onclose=()=>{history.replaceState(null,'',location.pathname);document.body.style.overflow=''};dlg.onkeydown=e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
+let sx;$('.display').ontouchstart=e=>sx=e.touches[0].clientX;$('.display').ontouchend=e=>{let dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx>0?-1:1)};
+draw();let start=view.findIndex(x=>x.id===decodeURIComponent(location.hash.slice(1)));if(start!==-1)show(start);
+const u2=n=>[n&255,n>>>8&255],u4=n=>[...u2(n),...u2(n>>>16)];
+const table=Array.from({length:256},(_,c)=>{for(let i=0;i<8;i++)c=c&1?0xedb88320^(c>>>1):c>>>1;return c});
+function makeZip(parts){
+ let out=[],dirs=[],offset=0,size=0;let dt=new Date(),date=(dt.getFullYear()-1980)*512+(dt.getMonth()+1)*32+dt.getDate(),time=dt.getHours()*2048+dt.getMinutes()*32;
+ for(let [url,b] of parts){
+  let name=new TextEncoder().encode(url),n=b.length,c=-1;for(let v of b)c=table[(c^v)&255]^(c>>>8);
+  let hdr=[20,0,0,8,0,0,...u2(time),...u2(date),...u4(~c),...u4(n),...u4(n),...u2(name.length),0,0];
+  let central=new Uint8Array([80,75,1,2,20,0,...hdr,...Array(10).fill(0),...u4(offset),...name]);
+  let loc=new Uint8Array([80,75,3,4,...hdr,...name]);out.push(loc,b);dirs.push(central);offset+=loc.length+n;size+=central.length
+ }
+ return new Blob([...out,...dirs,new Uint8Array([80,75,5,6,0,0,0,0,...u2(parts.length),...u2(parts.length),...u4(size),...u4(offset),0,0])],{type:'application/zip'})
+}
+$('#zip').onclick=async()=>{
+ if(busy)return;let todo=(view.length?view:items).slice(),parts=[],count=0,b=$('#zip');b.disabled=busy=true;
+ try{
+  for(let i=0;i<todo.length;i+=5)await Promise.all(todo.slice(i,i+5).map(async o=>{let r=await fetch(o.url);if(!r.ok)throw Error();parts.push([o.url,new Uint8Array(await r.arrayBuffer())]);b.textContent='Сборка '+(++count)+' / '+todo.length}));
+  let a=document.createElement('a');a.href=URL.createObjectURL(makeZip(parts.sort((a,b)=>a[0].localeCompare(b[0]))));a.download='FORS-Logos-'+todo.length+'.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ }catch{let m=$('#msg');m.hidden=false;m.textContent='Загрузка прервалась. Попробуйте ещё раз.';setTimeout(()=>m.hidden=true,4500)}
+ finally{busy=b.disabled=false;draw()}
+}
+</script></body></html>
